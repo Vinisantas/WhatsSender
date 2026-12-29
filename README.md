@@ -59,7 +59,7 @@ WhatsSender é um aplicativo desenvolvido em Python para envio em massa de mensa
 
 1. Clone este repositório:
    ```bash
-   git clone https://github.com/seu-usuario/WhatsSender.git
+   git clone https://github.com/Vinisantas/WhatsSender.git
    cd WhatsSender
 
 
@@ -71,7 +71,7 @@ pip install -r requirements.txt
 
 3. Execute o aplicativo:
 
-python whats_sender.py
+python main.py
 
 
 
